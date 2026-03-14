@@ -1,0 +1,5 @@
+# E2B sandbox template for Web3 dApp development
+id = "b6q4fgjrbofjfqa4gjqi"
+dockerfile = "e2b.Dockerfile"
+name = "web3-nextjs"
+start_cmd = "cd /home/user/app && npm run dev"
